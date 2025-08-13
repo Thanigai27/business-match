@@ -1,0 +1,141 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+
+:root {
+  --primary-color: #4f46e5; 
+  --primary-light: #6366f1;
+  --secondary-color: #f59e0b; 
+  --text-color: #1f2937;
+  --light-text: #9ca3af;
+  --bg-color: #f3f4f6;
+  --card-bg: #ffffff;
+  --border-radius: 12px;
+  --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-strong: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+
+.card,
+.onboarding-card {
+  background-color: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-light);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover,
+.onboarding-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-strong);
+}
+
+
+.btn-animated {
+  background-color: var(--primary-color);
+  color: white;
+  font-weight: 600;
+  padding: 0.6rem 1.5rem;
+  border-radius: var(--border-radius);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-animated:hover {
+  background-color: var(--primary-light);
+  transform: scale(1.05);
+}
+
+
+.btn-glow {
+  background-color: var(--secondary-color);
+  color: white;
+  font-weight: 600;
+  padding: 0.6rem 1.5rem;
+  border: none;
+  border-radius: var(--border-radius);
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.6);
+  transition: all 0.3s ease;
+}
+
+.btn-glow:hover {
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.9);
+  transform: scale(1.05);
+}
+
+
+.btn-outline-glow {
+  border: 2px solid white;
+  color: white;
+  font-weight: 600;
+  padding: 0.6rem 1.5rem;
+  border-radius: var(--border-radius);
+  transition: all 0.3s ease;
+}
+
+.btn-outline-glow:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+form label {
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+  display: inline-block;
+}
+
+form input,
+form textarea,
+form select {
+  border-radius: var(--border-radius);
+  border: 1px solid #d1d5db;
+  padding: 0.6rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+  outline: none;
+  border-color: var(--primary-light);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.3);
+}
+
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.onboarding-bg {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
+
+.text-muted {
+  color: var(--light-text) !important;
+}

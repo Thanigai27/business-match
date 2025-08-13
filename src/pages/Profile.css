@@ -1,0 +1,62 @@
+
+
+
+body {
+  background: linear-gradient(270deg, #6a11cb, #2575fc);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  color: #f6efef;
+  font-family: 'Poppins', sans-serif;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+.profile-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  animation: fadeSlideUp 0.8s ease forwards;
+  transform: translateY(50px);
+  opacity: 0;
+}
+
+@keyframes fadeSlideUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+.profile-card .card-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #0b0c0c; 
+  text-shadow: 0 3px 8px rgba(244, 94, 94, 0.5);
+}
+
+
+.profile-card p {
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+  color: #0924ea; 
+}
+
+
+.profile-card strong {
+  color: #010c08; 
+}
+
+
+.profile-card:hover {
+  box-shadow: 0 12px 40px rgba(0, 255, 157, 0.6);
+  transform: translateY(-5px) scale(1.02);
+  transition: all 0.3s ease-in-out;
+}

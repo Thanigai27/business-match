@@ -1,0 +1,132 @@
+
+.animated-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1d1f27, #2c3e50);
+  background-size: 400% 400%;
+  animation: gradientShift 10s ease infinite;
+  padding: 20px;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+.sidebar {
+  padding: 20px;
+  height: calc(100vh - 60px);
+  position: sticky;
+  top: 60px;
+  border-radius: 12px;
+}
+
+.sidebar.glass {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar ul {
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 15px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  color: #f1f1f1;
+  transition: all 0.3s ease;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateX(4px);
+}
+
+
+.fade-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.fade-enter-active {
+  opacity: 1;
+  transform: translateY(0px);
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+
+.fade-exit {
+  opacity: 1;
+}
+
+.fade-exit-active {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+
+.custom-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: none;
+  padding: 30px;
+  border-radius: 16px;
+  color: white;
+  max-width: 500px;
+  margin: auto;
+}
+
+.custom-card h3 {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+
+.btn-glow {
+  background: #4cafef;
+  border: none;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(76, 175, 239, 0.6);
+  transition: all 0.3s ease;
+}
+
+.btn-glow:hover {
+  background: #3b9bd8;
+  box-shadow: 0 0 20px rgba(76, 175, 239, 0.8);
+}
+
+.btn-outline-glow {
+  border: 2px solid #4cafef;
+  color: #4cafef;
+  padding: 12px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-glow:hover {
+  background: #4cafef;
+  color: white;
+  box-shadow: 0 0 20px rgba(76, 175, 239, 0.8);
+}
+
+
+.brand {
+  color: #4cafef;
+  font-weight: bold;
+}
+
+
+p, h3, li, a {
+  color: #f1f1f1;
+}

@@ -1,0 +1,120 @@
+
+.buyer-modal .modal-content {
+  background: rgba(25, 25, 35, 0.92);
+  backdrop-filter: blur(16px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #fff;
+  box-shadow: 0px 8px 32px rgba(0, 255, 200, 0.2);
+  animation: fadeInModal 0.4s ease-out;
+}
+
+
+.buyer-modal-header {
+  background: linear-gradient(90deg, #00ffb3, #00c4ff);
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  padding: 14px 20px;
+}
+
+.buyer-modal-header .modal-title {
+  font-weight: 700;
+  color: #fff;
+}
+
+
+.buyer-modal-body {
+  padding: 20px;
+}
+
+
+.custom-list .list-group-item {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  border: none;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: background 0.2s ease;
+}
+
+.custom-list .list-group-item:hover {
+  background: rgba(0, 255, 200, 0.1);
+}
+
+
+.buyer-modal-body .bg-dark {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+
+.custom-file-input {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ddd;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.custom-file-input:hover {
+  border-color: #00ffb3;
+  background: rgba(0, 255, 179, 0.08);
+}
+
+
+.glow-btn {
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.glow-btn:hover {
+  box-shadow: 0px 0px 15px rgba(0, 255, 179, 0.6);
+  transform: translateY(-1px);
+}
+
+
+.ai-summary {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 16px;
+}
+
+.ai-summary h6 {
+  font-weight: 700;
+  background: linear-gradient(90deg, #ffd700, #ff8800);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.ai-summary .bg-light {
+  background: rgba(255, 255, 255, 0.15) !important;
+  color: #fff;
+}
+
+
+.fade-in {
+  animation: fadeInUp 0.6s ease;
+}
+
+.animate-summary {
+  animation: fadeInSummary 0.6s ease;
+}
+
+@keyframes fadeInModal {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInSummary {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,52 @@
+
+.settings-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4a90e2, #9013fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+
+.settings-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  color: white;
+}
+
+.settings-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+
+.gradient-text {
+  background: linear-gradient(90deg, #ff7eb3, #ff758c, #ffb199);
+  background-clip: text;
+  -webkit-background-clip: text; 
+  color: transparent; 
+  -webkit-text-fill-color: transparent;
+}
+
+
+
+.custom-btn {
+  background: linear-gradient(90deg, #ff758c, #ff7eb3);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.custom-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #ff7eb3, #ff758c);
+}
+
+
+@import url("https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css");

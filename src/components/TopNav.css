@@ -1,0 +1,76 @@
+
+.custom-navbar {
+  background: linear-gradient(135deg, #0d1b2a, #1b263b);
+  padding: 0.8rem 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.brand-logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #ffffff !important;
+  letter-spacing: 1px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.brand-logo span {
+  margin-right: 8px;
+  font-size: 1.6rem;
+}
+.brand-logo:hover {
+  transform: scale(1.05);
+  color: #00d4ff !important;
+}
+
+
+.nav-item-link {
+  color: #e0e0e0 !important;
+  font-weight: 500;
+  margin: 0 0.5rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+.nav-item-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: #00d4ff;
+  transition: width 0.3s ease;
+}
+.nav-item-link:hover {
+  color: #00d4ff !important;
+}
+.nav-item-link:hover::after {
+  width: 100%;
+}
+
+
+.marketplace-btn {
+  background: linear-gradient(135deg, #00d4ff, #0077ff);
+  color: #ffffff !important;
+  border: none;
+  font-weight: 600;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(0, 212, 255, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+.marketplace-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 212, 255, 0.5);
+}
+
+
+@media (max-width: 991px) {
+  .nav-item-link {
+    margin: 0.5rem 0;
+    display: block;
+  }
+  .marketplace-btn {
+    margin-top: 0.5rem;
+    width: 100%;
+  }
+}

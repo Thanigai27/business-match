@@ -1,0 +1,53 @@
+
+.buyer-card {
+  background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.buyer-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 6px 20px rgba(0, 255, 150, 0.35);
+}
+
+
+.buyer-title {
+  font-size: 1.2rem;
+  background: linear-gradient(90deg, #00ffb3, #00c4ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 700;
+}
+
+
+.badge {
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+
+.glow-btn {
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  padding: 6px 12px;
+}
+
+.glow-btn:hover {
+  box-shadow: 0 0 10px rgba(0, 255, 150, 0.6);
+  transform: scale(1.05);
+}
+
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px; 
+}
+
+.button-group .btn {
+  min-width: 80px; 
+}
